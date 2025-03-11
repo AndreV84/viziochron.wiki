@@ -2,4 +2,4 @@
 ## Test code
 `print("hello world")`
 
-[section A](github.com/AndreV84/viziochron/wiki/SectionA)
+[section A](https://github.com/AndreV84/viziochron/wiki/SectionA)
